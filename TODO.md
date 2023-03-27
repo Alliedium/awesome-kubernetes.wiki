@@ -57,3 +57,8 @@ Very briefly.
 ### Kubelets
 ### DaemonSets
 ### Pod lifecycle
+
+### Other Tools
+- Kilo
+- Kong
+- ArgoCD
